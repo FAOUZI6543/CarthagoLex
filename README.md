@@ -163,6 +163,37 @@ curl http://localhost:5000/api/health
 
 ---
 
+## 🇫🇷 Plugin Claude Code — Compétences juridiques France
+
+Ce dépôt embarque le plugin Claude Code [`legal-france`](https://github.com/Tough-Respawn/claude-legal-skills-france) (vendored sous `plugins/legal-france/`, catalogué par `.claude-plugin/marketplace.json`). Il donne à Claude 8 skills spécialisés en droit français (civil, pénal, travail, affaires, administratif, numérique, européen + méta-skill de routage), 10 modèles de documents et l'intégration Judilibre pour la jurisprudence de la Cour de cassation.
+
+### Tester le plugin
+
+**Option rapide (session unique, sans installation) :**
+```bash
+claude --plugin-dir ./plugins/legal-france
+```
+Puis, dans la session, essayez `/droit mon proprio refuse de me rendre la caution` ou `/jurisprudence harcèlement moral`.
+
+**Option installée (persiste dans le dépôt, via le marketplace local) :**
+```
+/plugin marketplace add .
+/plugin install legal-france@legal-france
+/reload-plugins
+```
+
+Vérifiez que tout est valide avant de tester :
+```bash
+claude plugin validate .
+claude plugin validate ./plugins/legal-france
+```
+
+Scénarios de test (auto-déclenchement des skills, rédaction de documents, intégration Judilibre) : voir `legal-france-plugin-docs/tests/`.
+
+Configuration optionnelle de l'API Judilibre (variables `PISTE_CLIENT_ID` / `PISTE_CLIENT_SECRET`) : voir `legal-france-plugin-docs/UPSTREAM_README.md`.
+
+---
+
 ## 🧪 Tests
 
 ```bash
