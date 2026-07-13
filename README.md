@@ -163,6 +163,18 @@ curl http://localhost:5000/api/health
 
 ---
 
+## 🔌 Serveur MCP Judilibre
+
+Un serveur [MCP](https://modelcontextprotocol.io/) donnant accès à l'API Judilibre (jurisprudence judiciaire française : Cour de cassation, cours d'appel) est fourni via `.mcp.json` à la racine du projet. Il permet à un client compatible MCP (ex. Claude Code) d'interroger directement la jurisprudence pendant le développement ou l'analyse de dossiers.
+
+### Configuration
+1. Obtenez une clé API Judilibre auprès de la [PISTE](https://piste.gouv.fr/).
+2. Ajoutez-la à votre `.env` :
+   ```env
+   JUDILIBRE_API_KEY=your_api_key
+   ```
+3. Le serveur est lancé automatiquement par un client MCP compatible (via `uv`) à partir de la configuration `.mcp.json`.
+
 ## 🧪 Tests
 
 ```bash
