@@ -1,0 +1,24 @@
+{
+  "mcpServers": {
+    "LibreJustice": {
+      "type": "http",
+      "url": "https://librejustice.fr/mcp",
+      "description": "Recherche et texte intégral de jurisprudence et de normes françaises, européennes, internationales et de 59 droits étrangers. Connecteur prioritaire pour tous les skills de ce plugin."
+    },
+    "OpenLegi": {
+      "type": "http",
+      "url": "https://www.openlegi.fr",
+      "description": "Recherche et texte intégral via l'API officielle Légifrance (codes, textes réglementaires, conventions collectives KALI, jurisprudence judiciaire/administrative/financière, CNIL). Recoupement systématique avec LibreJustice."
+    },
+    "Moonlit": {
+      "type": "http",
+      "url": "https://mcp.moonlit.ai/mcp",
+      "description": "Doctrine (350 000+ articles), jurisprudence et normes de 30+ juridictions à priorité européenne. Utile pour la recherche doctrinale et le droit comparé."
+    },
+    "SMARTLAWYER": {
+      "type": "http",
+      "url": "https://mcp.smartlawyer.ai/mcp?api_key=sk-sl-votre-clé",
+      "description": "Recherche jurisprudentielle Cour de cassation et cours d'appel — connecteur prioritaire pour le droit social et le droit du travail dans ce plugin (couverture plus fiable et plus récente que les connecteurs par défaut sur ces matières). Nécessite une clé API personnelle générée sur smartlawyer.ai/settings (préfixe sk-sl-) : remplacer 'sk-sl-votre-clé' par votre propre clé avant d'installer ce connecteur."
+    }
+  }
+}
